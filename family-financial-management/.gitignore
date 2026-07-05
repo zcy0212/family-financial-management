@@ -21,6 +21,15 @@
 # misc
 .DS_Store
 *.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.token
+credentials.json
+service-account.json
 
 # debug
 npm-debug.log*
@@ -30,7 +39,9 @@ yarn-error.log*
 
 # env files (privacy)
 .env
+.env.*
 .env.*.local
+!.env.example
 
 # vercel
 .vercel
@@ -46,11 +57,25 @@ __pycache__/
 *.egg-info/
 dist/
 
-# SQL backups (database contents)
+# Database files (database contents)
 *.sql
+*.sql.gz
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.backup
+/dump/
+/backups/
+/data/
 
 # IDE
 .idea/
+.vscode/
+*.swp
+*.swo
+*~
 
 # Claude Code local settings (contains personal prefs)
 .claude/settings.local.json
